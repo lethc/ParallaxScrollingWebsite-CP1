@@ -22,7 +22,7 @@ To try it, download the repository and open `index.html` in the browser.
 
 ### Properties
 
-- **_box-sizing_**:The `box-sizing` property in CSS determines how the total width and height of an element is calculated. By default, the width and height of an element is calculated based on the content, padding, and border. With `box-sizing: border-box`, the width and height of an element is calculated based on the content, padding, and border, with the padding and border included in the total width and height. This property is useful for creating layouts with precise dimensions and spacing, without having to account for the additional width and height created by padding and border.
+- **_box-sizing_**:The `box-sizing` property in CSS determines how the total width and height of an element is calculated. By default (`content-box`), the `width` and `height` you set only cover the content, and the padding and border are added on top. With `box-sizing: border-box`, the `width` and `height` you set already include the padding and border. This property is useful for creating layouts with precise dimensions and spacing, without having to account for the additional width and height created by padding and border.
 
 > **_What is the difference between a class and an id in html?_**
 
