@@ -2,7 +2,21 @@
 
 - Learning html, css and javascript
 
-![image](https://user-images.githubusercontent.com/79492525/229615159-99169dc6-1598-4b3f-b50b-6f161468586f.png)
+![The landscape separates into layers as the page scrolls: the leaf flies away, the hills slide apart and the title sinks behind the plants](demo.gif)
+
+## How it works
+
+The landscape is made of eight transparent images stacked on top of each other. When the page scrolls, `script.js` reads `window.scrollY` and moves some of them at different speeds, which creates the feeling of depth:
+
+| Layer | What it does while scrolling down |
+| --- | --- |
+| `leaf` | Flies up and to the right |
+| `hill4` and `hill5` | Slide apart, one to the left and the other to the right |
+| `hill1` | Moves down at the scrolling speed, so it seems to stay still |
+| `text` | Moves down until it hides behind the plants |
+| `hill2`, `hill3`, `tree` and `plant` | Scroll normally with the page |
+
+To try it, download the repository and open `index.html` in the browser.
 
 ## CSS
 
